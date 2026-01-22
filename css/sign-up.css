@@ -1,0 +1,35 @@
+#sign-up-sec {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    
+}
+
+#sign-up-sec-1 h1{
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+#sign-up-sec-1 p{
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+#sign-up-btn {
+    background-color: #3882f6;
+    color: #e5e7eb;
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 10px 30px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.3 ease;
+}
+
+.sign-up-btn:hover{
+    background-color: #f9faf8;
+    color: #1f2937;
+}

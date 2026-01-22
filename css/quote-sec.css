@@ -1,0 +1,18 @@
+#quote-sec{
+    display: flex;
+    flex-direction: column;
+    background-color: #e5e7eb;
+    padding: 25px;
+}
+
+#quote{
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+    margin-bottom: 0;
+}
+
+#author{
+    margin-top: 0;
+    align-self: last baseline;
+}

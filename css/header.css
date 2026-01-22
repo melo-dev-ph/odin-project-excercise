@@ -1,0 +1,17 @@
+#header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+#links {
+    display: flex;
+    gap: 15px;
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+#header h1{
+    color: #f9faf8;
+}

@@ -1,0 +1,25 @@
+#inf-sec{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;  
+    background-color: white;
+    
+}
+
+#informations {
+    display: flex;
+    
+}
+
+#inf-sec h1{
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+}
+
+#inf-sec p{
+    font-size: 18px;
+    color: #1f2937;
+}

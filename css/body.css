@@ -1,0 +1,10 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100vh;
+    padding-left: 20%;
+    padding-right: 20%;
+    background-color: #1f2937;
+}
